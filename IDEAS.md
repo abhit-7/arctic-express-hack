@@ -3,7 +3,7 @@
 Track: **build something people would pay for**, with creative, central use of **CREEM** and **Keenable**.
 Scores are Claude's estimates, not a blind panel: official rubric /100 (Execution, Integration, Business, Creativity, Demo, 20 each), our 16 criteria /80, final = mean of both on /100. Treat ±4 as noise.
 
-Status: **DECIDING** (add `PICKED` next to the winner). Bookmarked: THE FIXER, SPAWN, RESURRECTION, FOOTNOTES, GENESIS, MERCENARY, BLACKOUT.
+Status: **DECIDING** (add `PICKED` next to the winner). Bookmarked: THE FIXER, SPAWN, RESURRECTION, FOOTNOTES, GENESIS, MERCENARY, BLACKOUT, DRESS REHEARSAL, INDIE INSTEAD.
 
 ## BOOKMARKED (full detail)
 Scores are Claude's estimates (not a blind panel), about ±4. Official = Execution / Integration / Business / Creativity / Demo, 20 each.
@@ -66,6 +66,21 @@ Scores are Claude's estimates (not a blind panel), about ±4. Official = Executi
 - Scores: 16 / 19 / 18 / 17 / 20 = official 90; ours 74/80; final 91. Adjacent (enterprise payment routing).
 - Risks: 300 checkouts at once (fallback 30 live + rest pre-created); cards can't move, customers re-buy.
 
+### DRESS REHEARSAL (bookmarked 10:21, "boring as is, simulated, but I see potential; refine"): final 90
+**Launch your product to 500 real people's AI twins before you launch it.**
+- Built on: Mistralverse (Mistral Worldwide 2026 global winner: living AI society with money; the AI mayor crashed the economy) + Gentoo "Oracle of Delphi" (GPT-5 Hackathon 1st: digital clones of real shoppers simulate promotions).
+- What it does: founder types an idea or URL. Keenable builds the market from the real web: 500 buyer agents, each one's personality a real person's public post about this problem (linked, no invented personas); competitor shops built from real competitors' pricing pages (cited table). A living city on screen: agents browse, compare, complain, defect and buy through real CREEM test checkouts (revenue from real webhooks). Emergent drama ("competitor drops price, 40 agents defect"). Judge changes the price live and the crowd reacts. The winning price and positioning go live as a real CREEM product in one click.
+- Who pays: founders (EUR 99 per rehearsal, EUR 299/month teams); CREEM gains merchants with a tested launch price.
+- Scores (Claude estimate): 15 / 19 / 18 / 18 / 20 = official 90; ours 72/80; final 90. Adjacent (Gentoo, Aaru, Synthetic Users).
+- Weakness (user): simulated data. To refine: make more of it real.
+
+### INDIE INSTEAD (bookmarked 10:21, "good, could be part of a larger project"): final 87
+**At the moment you buy from a giant, the indie alternative appears.**
+- Built on: Vom Platzl (hackaTUM 2025 overall winner: an overlay at the moment of buying pointing to local stores, "not a new app, not a marketplace") + Fan Check (Wise 2026: how much of your money reaches the creator).
+- What it does: browser overlay on big SaaS checkouts: "One person in Lisbon makes this for EUR 9. Feature match 9 of 10 (sources). Buy direct in one click (CREEM)." Keenable does the live feature and price comparison with citations; CREEM sells the indie product.
+- Who pays: indie makers 10% per sale; buyers save; CREEM gets volume.
+- Scores: 17 / 18 / 17 / 17 / 18 = official 87; ours 70/80; final 87.
+
 ## Rejected at 09:49
 
 ### TRUE FANS: final 87 ("incredibly boring, no ambition, awful use of CREEM")
@@ -103,3 +118,6 @@ WHEN (content that unlocks when a real web event happens, 88), HUMAN MADE (origi
 
 ## Rejected at 10:12
 EVERYWHERE (launch in 40 countries in 60 s, local demand + voice, 89), UNLOCKED (room-wide unlock on a real web event, 89).
+
+## Rejected at 10:21
+SWITCHBOARD (switch SaaS to indie equivalents, 88: "generic"), REFUND RAIDERS (AI fraudsters vs your store, 87: "typical cybersec"), MACHINE HANDSHAKE (two AIs haggle and settle, 86: "nobody pays for that").
