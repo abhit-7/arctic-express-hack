@@ -3,25 +3,53 @@
 Track: **build something people would pay for**, with creative, central use of **CREEM** and **Keenable**.
 Scores are Claude's estimates, not a blind panel: official rubric /100 (Execution, Integration, Business, Creativity, Demo, 20 each), our 16 criteria /80, final = mean of both on /100. Treat ±4 as noise.
 
-Status: **DECIDING** (add `PICKED` next to the winner)
+Status: **DECIDING** (add `PICKED` next to the winner). Bookmarked: THE FIXER, SPAWN, RESURRECTION, FOOTNOTES, GENESIS.
 
-## Bookmarked: THE FIXER (user, 09:49)
+## BOOKMARKED (full detail)
+Scores are Claude's estimates (not a blind panel), about ±4. Official = Execution / Integration / Business / Creativity / Demo, 20 each.
 
-### 1. THE FIXER: final 88
-Every answer on the internet has an author. Now you can hire them.
-- Problem: stuck on an exact problem (bug, visa form, grant rule) that one stranger already solved publicly; you can't find or reach them, and they earn nothing.
-- Keenable: finds the people behind solutions (Search + Fetch extraction: author, date, "this fixed it" replies; acquired_before = who solved it first).
-- CREEM: paid 20-min session; licence key = one-time call ticket; auto-refund if the expert declines in 24 h.
-- Pay: stuck people pay for 20 minutes (GLG, Codementor prove it); we take 20%.
-- Demo: judge types a real problem, "3 people on Earth solved this" with proof; ideally one is in the room (ask an engineer at the 11:30 workshop, with consent).
-- Scores: 16 / 17 / 18 / 18 / 19 = official 88, ours 71/80. Originality Clear (mentor marketplaces use their own roster).
-- Risks: opt-in contact only; v1 pays experts outside CREEM; author extraction unverified.
+### THE FIXER (bookmarked 09:49): final 88
+**Every answer on the internet has an author. Now you can hire them.**
+- Problem: you're stuck on an exact problem (a weird bug, a visa form, a grant rule, a tax rule). One stranger already solved exactly this in a blog post or forum answer years ago. You'd pay them for 20 minutes, but you can't find or reach them, and AI read their answers for free while they earn nothing.
+- What it does: (1) you describe the problem in your own words; (2) Keenable searches for people who solved it publicly (Search + Fetch with extraction: author, date, "this fixed it" replies; acquired_before = who solved it first); (3) you get a short list of real humans with proof ("Maria solved this in 2023 (link), 41 people thanked her"); (4) you book 20 minutes via CREEM: the licence key is the one-time call ticket sent to both; auto-refund if the expert declines in 24 h; (5) experts earn from answers they wrote years ago.
+- Who pays: stuck people pay for expert time (GLG, Codementor prove it); we take 20% of each booking. Mentor platforms only match from their own roster; we find the actual author on the open web.
+- Demo: judge types a real problem; ~10 s later "3 people on Earth have publicly solved this" with posts, dates, thanks. Best: one of them is in the room (ask a Keenable/CREEM engineer at the 11:30 workshop, with consent, or a teammate's own old post). Judge books with a test card; the expert's phone gets the ticket.
+- Scores: 16 / 17 / 18 / 18 / 19 = official 88; ours 71/80; final 88. Originality Clear.
+- Risks: opt-in contact only (no spam); v1 pays experts outside CREEM; author and "it worked" extraction unverified.
 
+### SPAWN (bookmarked 09:56): final 88
+**A business is born from every unanswered question.**
+- What it does: Keenable finds questions many people ask that the web hasn't answered (who asked, with links). An agent builds the answer (dataset or report with a citation per cell), creates a CREEM product itself through the API, prices it from comparable products, sells it worldwide (CREEM as merchant of record handles tax), and tells everyone who asked that it exists.
+- Creative CREEM: an AI agent is the seller (creates products, prices and checkouts, earns). Creative Keenable: demand detection plus SELECT building the product.
+- Who pays: the askers (EUR 9-29 per answer); v2 founders pay for proven demand plus a ready product.
+- Demo: judge asks something the web can't answer, "37 others asked this (links) · 0 answers exist", product builds live, judge buys; counter "products spawned today: 14 · revenue".
+- Scores: 15 / 19 / 16 / 19 / 18 = official 87; final 88.
 
-## Bookmarked: SPAWN (user, 09:56)
-A business is born from every unanswered question. Keenable finds questions many people ask that the web hasn't answered (who asked, with links); an agent builds the answer (dataset/report, a citation per cell), creates a CREEM product itself via the API, prices it from comparables, sells it worldwide (CREEM as merchant of record handles tax) and tells everyone who asked.
-- Demo: judge asks something unanswered, "37 others asked this (links) · 0 answers exist", product builds live, judge buys; counter "products spawned today".
-- Score (Claude estimate): 15 / 19 / 16 / 19 / 18 = official 87, final 88.
+### RESURRECTION (bookmarked 09:37): final 88
+**Name an app you loved that died. Agents dig up its grave, find everyone who still misses it, rebuild it, and it comes back the moment enough people pay.**
+- Problem: loved software dies (Google Reader, Vine, Sunrise, the small tool your team used); users are left with petitions. Revivals happen one at a time when someone rich pays (Jack Dorsey backing the diVine Vine reboot).
+- What it does: (1) anyone names a dead app; (2) Keenable digs up the grave: shutdown post and date, original feature list from the product's own pages (Fetch with extraction, acquired_before); (3) Keenable finds the mourners: every public "bring it back" post as a table with links (Search + SELECT), live counter; (4) a Claude Code fleet rebuilds the core under a new name; (5) mourners pledge EUR 5 via CREEM; at the goal every pledger's licence key is minted and unlocks the revived app; goal missed = automatic refunds; (6) an indie hacker adopts the revival with a customer list and pre-orders.
+- Who pays: mourners (Kickstarter-style), revivers (we take 8% of pledges plus a cut of the subscription); CREEM gains merchants with waiting customers.
+- Demo: "Name an app you miss." Grave appears, counter "Still asking for it: 1,240", rebuilt app runs (built today, said aloud), judge pledges, meter crosses 250, keys fire, "It's back. You asked for this in 2019 (your post)."
+- Scores: 15 / 18 / 16 / 19 / 19 = official 87; ours 72/80; final 88. Originality Clear.
+- Risks: rebuild not live in 90 s; trademarks (new names); Keenable pages from before a shutdown unverified. User verdict: "ok but not striking enough".
+
+### FOOTNOTES (bookmarked 09:41): final 90 (range 86-91)
+**Every price has footnotes.** The same product costs a different amount for every company, worked out live from public facts, every cent with a clickable source.
+- Example: startup that raised EUR 20M pays EUR 412 ("raised EUR 20M in Oct (link)", "240 employees (link)"); 3-person agency in Portugal EUR 59; open-source maintainer EUR 9. A "this is wrong" button re-fetches the source and re-prices.
+- Keenable: buyer profile with a citation per fact (SELECT, Fetch), acquired_before = early-believer discount. CREEM: custom_price one-time checkout per buyer, footnotes in checkout metadata (receipt with reasons), licence tier follows price. We take 10% of the uplift measured from webhooks.
+- Demo: three judges type their companies; three prices side by side with footnotes; one contests a footnote and the price changes; one pays.
+- Timely: New York's Algorithmic Pricing Disclosure Act (in force 10 Nov 2025) forces "THIS PRICE WAS SET BY AN ALGORITHM USING YOUR PERSONAL DATA"; ours uses public facts only, all shown, contestable.
+- Scores: 17 / 19 / 17 / 19 / 19 = official 91; ours 72/80; final 90. Adjacent (Personyze personalises pricing pages by firmographics).
+- Moral problem (why it's parked): still profiling; charging more because a buyer is rich; GDPR for individuals. Fair version (discounts only, opt-in, companies only) drops to ~86.
+
+### GENESIS (added 10:02, user: "quite boring, not very original"): final 90 (range 85-91)
+**Everyone in this room leaves with a business.**
+- What it does: anyone scans a QR and speaks 30 seconds about something they know. Keenable runs three checks: originality gate (already free on the web = we refuse to sell it), demand (people asking for exactly this, with links), price (comparable products as a cited table). Claude packages the knowledge (guide, checklist, template, dataset). CREEM creates product, price and checkout via the API, sold worldwide with tax handled by the merchant of record, no company needed; buyers get licence keys.
+- Demo: 40 phones in the room; the big screen fills with a grid of 40 newborn businesses (some grey: "already free online, not for sale"); the room buys from each other; live "EUR traded in this room · businesses with a first sale".
+- Who pays: owners keep 80%, we take 20% of sales (Gumroad / Stan model, zero effort).
+- Scores: 15 / 20 / 17 / 19 / 20 = official 91; ours 71/80; final 90.
+- Risks: 40 live builds (fallback 10 live + 30 seeded); per-owner payouts need revenue splits (unverified); "AI slop?" answered by the originality gate.
 
 ## Rejected at 09:49
 
@@ -42,10 +70,6 @@ In the EU you own the software you bought (UsedSoft v Oracle, 2012). Now you can
 - Demo: one judge sells, another buys, the licence dies on one phone and comes alive on the other.
 - Scores: 17 / 16 / 17 / 18 / 18 = 86, ours 69/80. Clear for indie digital goods (UsedSoft is enterprise).
 - Risk: Keenable is the weakest link here (pricing only).
-
-## Bookmarked (not picked, kept)
-- **RESURRECTION (88):** name a dead app, Keenable finds its grave and everyone still asking for it, a Claude Code fleet rebuilds it, pledges via CREEM mint licence keys when the goal is met. Verdict: "ok but not striking enough".
-- **FOOTNOTES (90):** a different price per company from public facts, every cent footnoted and contestable; CREEM custom_price + metadata receipts. Verdict: morally unclear (profiling, charging more because rich).
 
 ## Earlier today (rejected, kept for the record)
 - Impossible Trades (77-86): profit screenshots checked against that day's real prices. Boring.
