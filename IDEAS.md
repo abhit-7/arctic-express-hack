@@ -3,7 +3,7 @@
 Track: **build something people would pay for**, with creative, central use of **CREEM** and **Keenable**.
 Scores are Claude's estimates, not a blind panel: official rubric /100 (Execution, Integration, Business, Creativity, Demo, 20 each), our 16 criteria /80, final = mean of both on /100. Treat ±4 as noise.
 
-Status: **DECIDING** (add `PICKED` next to the winner). Bookmarked: THE FIXER, SPAWN, RESURRECTION, FOOTNOTES, GENESIS.
+Status: **DECIDING** (add `PICKED` next to the winner). Bookmarked: THE FIXER, SPAWN, RESURRECTION, FOOTNOTES, GENESIS, MERCENARY.
 
 ## BOOKMARKED (full detail)
 Scores are Claude's estimates (not a blind panel), about ±4. Official = Execution / Integration / Business / Creativity / Demo, 20 each.
@@ -51,6 +51,12 @@ Scores are Claude's estimates (not a blind panel), about ±4. Official = Executi
 - Scores: 15 / 20 / 17 / 19 / 20 = official 91; ours 71/80; final 90.
 - Risks: 40 live builds (fallback 10 live + 30 seeded); per-owner payouts need revenue splits (unverified); "AI slop?" answered by the originality gate.
 
+### MERCENARY (bookmarked 10:08): final 83
+**Your AI earns money while you sleep.**
+- An agent uses Keenable to find people on the web publicly offering to pay for small tasks ("I'll pay someone to convert this..."), does the work with Claude Code, delivers it, and bills them with a CREEM checkout link. The owner keeps the revenue; we take a cut.
+- Wow line: "my agent made EUR 140 overnight".
+- Risk: reads as spam (unsolicited replies); quality of delivered work. Needs opt-in / human approval before any outreach.
+
 ## Rejected at 09:49
 
 ### TRUE FANS: final 87 ("incredibly boring, no ambition, awful use of CREEM")
@@ -82,3 +88,6 @@ In the EU you own the software you bought (UsedSoft v Oracle, 2012). Now you can
 
 ## Rejected at 09:56 ("unambitious, uncreative")
 SEALED (paid predictions refunded if wrong, 85), COMMISSIONED (crowdfunded investigations, 85), ALREADY SELLING (fans become CREEM affiliates, 84), LAST 10 SEATS (agents bid for limited seats, 84).
+
+## Rejected at 10:08
+WHEN (content that unlocks when a real web event happens, 88), HUMAN MADE (originality-certified work, licence key as living certificate, 87).
