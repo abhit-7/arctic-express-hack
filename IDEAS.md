@@ -3,7 +3,7 @@
 Track: **build something people would pay for**, with creative, central use of **CREEM** and **Keenable**.
 Scores are Claude's estimates, not a blind panel: official rubric /100 (Execution, Integration, Business, Creativity, Demo, 20 each), our 16 criteria /80, final = mean of both on /100. Treat ±4 as noise.
 
-Status: **DECIDING** (add `PICKED` next to the winner). Bookmarked: THE FIXER, SPAWN, RESURRECTION, FOOTNOTES, GENESIS, MERCENARY.
+Status: **DECIDING** (add `PICKED` next to the winner). Bookmarked: THE FIXER, SPAWN, RESURRECTION, FOOTNOTES, GENESIS, MERCENARY, BLACKOUT.
 
 ## BOOKMARKED (full detail)
 Scores are Claude's estimates (not a blind panel), about ±4. Official = Execution / Integration / Business / Creativity / Demo, 20 each.
@@ -57,6 +57,15 @@ Scores are Claude's estimates (not a blind panel), about ±4. Official = Executi
 - Wow line: "my agent made EUR 140 overnight".
 - Risk: reads as spam (unsolicited replies); quality of delivered work. Needs opt-in / human approval before any outreach.
 
+### BLACKOUT (bookmarked 10:12, "half decent"): final 91
+**When the internet goes down, your sales don't.**
+- Crisis: Cloudflare outage 18 Nov 2025 (estimated $180-360M direct e-commerce losses); AWS us-east-1 outage 20 Oct 2025 (15+ hours).
+- Demo (Aftershock anatomy): world map of 300 real indie stores, all green; we cut the payment provider (simulated, said aloud); stores go red in a wave; counter "Sales lost: EUR 4,120 a minute". BLACKOUT detects the outage on the live web in seconds (Keenable: status pages, fresh posts), reads each store's public catalogue (Keenable Fetch with extraction), CREEM spins up a standby checkout for every store (tax handled worldwide); judges' phones (subscribed as customers by QR) buzz "We're still open, buy here"; they pay with test cards; map turns green city by city; counter reverses "Revenue rescued: EUR 38,900".
+- Both sides: seller crisis console + customer phone.
+- Who pays: insurance against a feared disaster, EUR 29/month; every rescued seller is now set up on CREEM (sponsor's real problem).
+- Scores: 16 / 19 / 18 / 17 / 20 = official 90; ours 74/80; final 91. Adjacent (enterprise payment routing).
+- Risks: 300 checkouts at once (fallback 30 live + rest pre-created); cards can't move, customers re-buy.
+
 ## Rejected at 09:49
 
 ### TRUE FANS: final 87 ("incredibly boring, no ambition, awful use of CREEM")
@@ -91,3 +100,6 @@ SEALED (paid predictions refunded if wrong, 85), COMMISSIONED (crowdfunded inves
 
 ## Rejected at 10:08
 WHEN (content that unlocks when a real web event happens, 88), HUMAN MADE (originality-certified work, licence key as living certificate, 87).
+
+## Rejected at 10:12
+EVERYWHERE (launch in 40 countries in 60 s, local demand + voice, 89), UNLOCKED (room-wide unlock on a real web event, 89).
