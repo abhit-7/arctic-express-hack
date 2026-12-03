@@ -179,3 +179,8 @@ All 40 ideas, blind scores, top-8 rewrites: see pipeline/ folder (gen-A..E.md, s
 - **MASTER 3: X-RAY** (SECRET MENU + PAID WHAT? + FREE WITH YOUR...): an X-ray of your money: every leak, hidden price and perk you already own; user: "very interesting, something I would pay for". Being upgraded toward 95.
 - **MASTER 2: STORMCHASER** (BLACKOUT + OPPORTUNIST + RADAR): when the market breaks, we're there in 90 seconds; user: "keep in mind". Being upgraded toward 95.
 - MASTER 1: GENESIS ENGINE (COSMOS + ROCKET + SPAWN + FIVE FOUNDERS): rejected, "no consumer or business would pay".
+
+## PICKED DIRECTION (11:03): MASTER 3 developed → working name UNDERTOW (alt: CLAWBACK)
+"Companies quietly charge loyal customers more. UNDERTOW shows the hidden currents pulling money out of your pocket, reverses them, and only charges from what you actually get back."
+Features: 1 Scan (screenshot of statement/subscriptions) · 2 Hidden prices (crowd-reported retention/secret offers, last 60 days, Keenable published_after + SELECT) · 3 Real prices (what people actually paid for big purchases + "before you buy" check) · 4 Already yours (perks from bank/uni/employer/carrier, Keenable Fetch on official pages) · 5 Clawback scripts + agent-drafted messages · 6 Pay from savings (CREEM custom_price = 20% of verified saving) · 7 Guardian (EUR 4/month, family licence key for 4) · 8 Loyalty Tax Index (public cited league table of companies; Fair Price merchants on CREEM featured) · 9 Give back (share your win, feeds the crowd).
+UI: money as a living particle flow field (wind-map style currents draining to companies), reversing to gold when clawed back; room view: the room's combined river.
