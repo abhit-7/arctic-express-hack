@@ -3,7 +3,7 @@
 Track: **build something people would pay for**, with creative, central use of **CREEM** and **Keenable**.
 Scores are Claude's estimates, not a blind panel: official rubric /100 (Execution, Integration, Business, Creativity, Demo, 20 each), our 16 criteria /80, final = mean of both on /100. Treat ±4 as noise.
 
-Status: **DECIDING** (add `PICKED` next to the winner). Bookmarked: THE FIXER, SPAWN, RESURRECTION, FOOTNOTES, GENESIS, MERCENARY, BLACKOUT, DRESS REHEARSAL, INDIE INSTEAD.
+Status: **DECIDING** (add `PICKED` next to the winner). Bookmarked: THE FIXER, SPAWN, RESURRECTION, FOOTNOTES, GENESIS, MERCENARY, BLACKOUT, DRESS REHEARSAL, INDIE INSTEAD, INDIE, OPPORTUNIST.
 
 ## BOOKMARKED (full detail)
 Scores are Claude's estimates (not a blind panel), about ±4. Official = Execution / Integration / Business / Creativity / Demo, 20 each.
@@ -81,6 +81,20 @@ Scores are Claude's estimates (not a blind panel), about ±4. Official = Executi
 - Who pays: indie makers 10% per sale; buyers save; CREEM gets volume.
 - Scores: 17 / 18 / 17 / 17 / 18 = official 87; ours 70/80; final 87.
 
+### INDIE (bookmarked 10:25, "potential: building the idea in front of them instead of buying it; not the most original; hard to demo creatively"): final 89
+**Every time you're about to pay a giant, we find, or build, the indie alternative.**
+- Lineage: INDIE INSTEAD (Vom Platzl, hackaTUM overall winner) + SPAWN (the Stripe Sessions 2026 keynote demo: an agent bought data, made a report, then published and priced it).
+- Flow: on a big company's checkout, an overlay shows 3 indie tools that do what you need (Keenable feature-match table with sources), one-click buy via CREEM. If none exists: "214 people asked for this too (links). Nobody makes it. Making it now." An agent builds it, Keenable prices it from comparables, CREEM sells it, and you are its first customer.
+- Who pays: buyers save; makers pay 10% per sale; every sale grows CREEM's merchants.
+- Scores: 15 / 19 / 17 / 19 / 19 = official 89; ours 71/80; final 89.
+
+### OPPORTUNIST (bookmarked 10:25, "somewhat interesting"): final 87
+**When the web changes, your offer is live in 3 minutes.**
+- Lineage: Bellhop (GPT-5 Codex Hackathon 1st: spotted a nearby conference and deployed a new page by itself) + BLACKOUT.
+- What it does: Keenable watches the web for moments that create buyers (a competitor shuts down, raises prices or goes down; a new regulation lands). The agent writes the right offer, creates it in CREEM (product + discount for stranded users), publishes the page and drafts replies for the threads where those users are asking.
+- Demo: a seeded "competitor sunset" is announced; 3 minutes later the rescue offer is live; a judge buys as a stranded user.
+- Scores: 16 / 19 / 17 / 16 / 18 = official 86; ours 71/80; final 87.
+
 ## Rejected at 09:49
 
 ### TRUE FANS: final 87 ("incredibly boring, no ambition, awful use of CREEM")
@@ -121,3 +135,6 @@ EVERYWHERE (launch in 40 countries in 60 s, local demand + voice, 89), UNLOCKED 
 
 ## Rejected at 10:21
 SWITCHBOARD (switch SaaS to indie equivalents, 88: "generic"), REFUND RAIDERS (AI fraudsters vs your store, 87: "typical cybersec"), MACHINE HANDSHAKE (two AIs haggle and settle, 86: "nobody pays for that").
+
+## Rejected at 10:25
+HAGGLE ME (argue for a better price, lie and it goes up, 88: "boring, overused"), SEVEN STEPS (Collison's seven-step agent business, 88: "boring"), HONEST QVC (AI-hosted live shopping with fact-check banners, 87).
