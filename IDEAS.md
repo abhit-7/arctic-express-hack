@@ -157,3 +157,6 @@ HAGGLE ME (argue for a better price, lie and it goes up, 88: "boring, overused")
 
 ## Rejected at 10:29
 HUSTLE (agent finds clients for your skills), AI KICKSTARTER (fund it, AI builds it same day; FablePool exists), RESURRECTION LIVE: all "boring".
+
+## Deep pipeline 10:32-10:42 (40 ideas, blind-judged)
+All 40 ideas, blind scores, top-8 rewrites: see pipeline/ folder (gen-A..E.md, scores.md, rewrites.md, rescores.md if present). Blind top before rewrite: MELT 78, SAMWER MACHINE 73, RAISE 73, BRICKED 72, UNWRAP 72, OWN IT 72, FOUNDER WRAPPED 71, OG 71.
