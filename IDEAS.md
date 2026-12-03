@@ -17,6 +17,12 @@ Every answer on the internet has an author. Now you can hire them.
 - Scores: 16 / 17 / 18 / 18 / 19 = official 88, ours 71/80. Originality Clear (mentor marketplaces use their own roster).
 - Risks: opt-in contact only; v1 pays experts outside CREEM; author extraction unverified.
 
+
+## Bookmarked: SPAWN (user, 09:56)
+A business is born from every unanswered question. Keenable finds questions many people ask that the web hasn't answered (who asked, with links); an agent builds the answer (dataset/report, a citation per cell), creates a CREEM product itself via the API, prices it from comparables, sells it worldwide (CREEM as merchant of record handles tax) and tells everyone who asked.
+- Demo: judge asks something unanswered, "37 others asked this (links) · 0 answers exist", product builds live, judge buys; counter "products spawned today".
+- Score (Claude estimate): 15 / 19 / 16 / 19 / 18 = official 87, final 88.
+
 ## Rejected at 09:49
 
 ### TRUE FANS: final 87 ("incredibly boring, no ambition, awful use of CREEM")
@@ -49,3 +55,6 @@ In the EU you own the software you bought (UsedSoft v Oracle, 2012). Now you can
 - Objection! (89): AI trial for buyer-seller disputes. Unoriginal (chargeback tools).
 - Poison Pages / Mystery Buyer (81-83 honest): merchant-of-record safety checks. Boring.
 - Overnight panel pick D29 Prove It, Get It Back (74) and backup D57 Leak Lock: see the private arctic-ideas repo.
+
+## Rejected at 09:56 ("unambitious, uncreative")
+SEALED (paid predictions refunded if wrong, 85), COMMISSIONED (crowdfunded investigations, 85), ALREADY SELLING (fans become CREEM affiliates, 84), LAST 10 SEATS (agents bid for limited seats, 84).
