@@ -3,7 +3,7 @@
 Track: **build something people would pay for**, with creative, central use of **CREEM** and **Keenable**.
 Scores are Claude's estimates, not a blind panel: official rubric /100 (Execution, Integration, Business, Creativity, Demo, 20 each), our 16 criteria /80, final = mean of both on /100. Treat ±4 as noise.
 
-Status: **DECIDING** (add `PICKED` next to the winner). Bookmarked: THE FIXER, SPAWN, RESURRECTION, FOOTNOTES, GENESIS, MERCENARY, BLACKOUT, DRESS REHEARSAL, INDIE INSTEAD, INDIE, OPPORTUNIST, ROCKET, FIVE FOUNDERS, SECRET MENU.
+Status: **DECIDING** (add `PICKED` next to the winner). Bookmarked: THE FIXER, SPAWN, RESURRECTION, FOOTNOTES, GENESIS, MERCENARY, BLACKOUT, DRESS REHEARSAL, INDIE INSTEAD, INDIE, OPPORTUNIST, ROCKET, FIVE FOUNDERS, SECRET MENU, FREE WITH YOUR + PAID WHAT.
 
 ## BOOKMARKED (full detail)
 Scores are Claude's estimates (not a blind panel), about ±4. Official = Execution / Integration / Business / Creativity / Demo, 20 each.
@@ -118,6 +118,12 @@ Scores are Claude's estimates (not a blind panel), about ±4. Official = Executi
 - CREEM: free to see your total; to unlock the step-by-step script per service, pay 20% of the first year's saving, computed live from the cited offers (custom_price checkout; receipt lists the offers it was based on). Or EUR 4/month alerts when a new hidden offer appears for something you pay for.
 - Demo: a judge names 3 subscriptions they really pay; big number "EUR 412/year in hidden discounts other people got (links)"; the judge opens one cancel flow on their phone, follows the script and gets the retention offer live on stage (EasyInsurance-style: money saved in the room).
 - Closest: Rocket Money (human bill negotiation), deal blogs. No live, cited, dated, crowd-reported secret menu priced by the saving. Adjacent to Clear.
+
+### FREE WITH YOUR... + PAID WHAT? (bookmarked 10:51 as one idea): "The internet knows what you already own and what people really paid"
+- Part 1 (FREE WITH YOUR...): your bank card, university email, library card, employer, phone contract and gym come with free extras nobody claims (LinkedIn Learning via library, cinema via bank, GitHub Pro/Figma via student email, Headspace via employer). Keenable maps perks from official pages and people's posts (links, dates). Demo: judges name their bank, university, carrier; "EUR 1,240/year you already have"; one claims a perk live.
+- Part 2 (PAID WHAT?): before a big purchase (car, laptop, sofa, course, venue, phone contract) see what people actually paid recently. Keenable builds a cited table of crowd-reported deal prices with dates and the exact sentences that won discounts. Demo: "Sticker EUR 1,499. People in Finland paid EUR 1,180 this autumn (14 links)."
+- CREEM: free to see the totals; unlock the personal claim list / negotiation pack priced live by value (custom_price: e.g. 10% of the sticker-vs-median gap, or EUR 5 per perk list); EUR 19/year alerts subscription.
+- Who pays: consumers who want money back or to not overpay (car-pricing and bill-cutting services prove the model).
 
 ## Rejected at 09:49
 
