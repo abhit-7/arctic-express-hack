@@ -3,7 +3,7 @@
 Track: **build something people would pay for**, with creative, central use of **CREEM** and **Keenable**.
 Scores are Claude's estimates, not a blind panel: official rubric /100 (Execution, Integration, Business, Creativity, Demo, 20 each), our 16 criteria /80, final = mean of both on /100. Treat ±4 as noise.
 
-Status: **DECIDING** (add `PICKED` next to the winner). Bookmarked: THE FIXER, SPAWN, RESURRECTION, FOOTNOTES, GENESIS, MERCENARY, BLACKOUT, DRESS REHEARSAL, INDIE INSTEAD, INDIE, OPPORTUNIST, ROCKET, FIVE FOUNDERS.
+Status: **DECIDING** (add `PICKED` next to the winner). Bookmarked: THE FIXER, SPAWN, RESURRECTION, FOOTNOTES, GENESIS, MERCENARY, BLACKOUT, DRESS REHEARSAL, INDIE INSTEAD, INDIE, OPPORTUNIST, ROCKET, FIVE FOUNDERS, SECRET MENU.
 
 ## BOOKMARKED (full detail)
 Scores are Claude's estimates (not a blind panel), about ±4. Official = Execution / Integration / Business / Creativity / Demo, 20 each.
@@ -110,6 +110,14 @@ Scores are Claude's estimates (not a blind panel), about ±4. Official = Executi
 - Weakness: can look like "Lovable with tabs". Scores: 14 / 17 / 16 / 18 / 20 = official 85; final 86.
 
 **Combination to explore (user, 10:29): ROCKET x FIVE FOUNDERS.**
+
+### SECRET MENU (bookmarked 10:49, "this is interesting"): final ~87
+**Every subscription you pay for has a cheaper hidden price. The internet already knows it.**
+- Why people buy: everyone overpays for subscriptions (millions pay apps like Rocket Money to cut bills). Companies quietly give hidden prices to people who know how to ask: retention offers on "cancel", student/regional plans, annual-switch deals, "message support for 40% off".
+- Creative Keenable: thousands of people already posted what they did and got ("Cancelled Adobe, got 3 months free", Reddit, Oct 2026). Keenable turns those scattered tips into a live, cited, dated "secret menu" per service (stale offers filtered by date).
+- CREEM: free to see your total; to unlock the step-by-step script per service, pay 20% of the first year's saving, computed live from the cited offers (custom_price checkout; receipt lists the offers it was based on). Or EUR 4/month alerts when a new hidden offer appears for something you pay for.
+- Demo: a judge names 3 subscriptions they really pay; big number "EUR 412/year in hidden discounts other people got (links)"; the judge opens one cancel flow on their phone, follows the script and gets the retention offer live on stage (EasyInsurance-style: money saved in the room).
+- Closest: Rocket Money (human bill negotiation), deal blogs. No live, cited, dated, crowd-reported secret menu priced by the saving. Adjacent to Clear.
 
 ## Rejected at 09:49
 
