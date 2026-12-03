@@ -3,7 +3,7 @@
 Track: **build something people would pay for**, with creative, central use of **CREEM** and **Keenable**.
 Scores are Claude's estimates, not a blind panel: official rubric /100 (Execution, Integration, Business, Creativity, Demo, 20 each), our 16 criteria /80, final = mean of both on /100. Treat ±4 as noise.
 
-Status: **DECIDING** (add `PICKED` next to the winner). Bookmarked: THE FIXER, SPAWN, RESURRECTION, FOOTNOTES, GENESIS, MERCENARY, BLACKOUT, DRESS REHEARSAL, INDIE INSTEAD, INDIE, OPPORTUNIST.
+Status: **DECIDING** (add `PICKED` next to the winner). Bookmarked: THE FIXER, SPAWN, RESURRECTION, FOOTNOTES, GENESIS, MERCENARY, BLACKOUT, DRESS REHEARSAL, INDIE INSTEAD, INDIE, OPPORTUNIST, ROCKET, FIVE FOUNDERS.
 
 ## BOOKMARKED (full detail)
 Scores are Claude's estimates (not a blind panel), about ±4. Official = Execution / Integration / Business / Creativity / Demo, 20 each.
@@ -95,6 +95,22 @@ Scores are Claude's estimates (not a blind panel), about ±4. Official = Executi
 - Demo: a seeded "competitor sunset" is announced; 3 minutes later the rescue offer is live; a judge buys as a stranded user.
 - Scores: 16 / 19 / 17 / 16 / 18 = official 86; ours 71/80; final 87.
 
+### ROCKET (bookmarked 10:29, "somewhat interesting"; user sees potential in combining with FIVE FOUNDERS): final 89
+**We automated Rocket Internet.**
+- Room hook: Project A (judges Natalie Chan, Miha Pavlovic) was founded by ex-Rocket Internet managing directors (Uwe Horstmann, Florian Heinemann, Christian Weiss, Thies Sander). Rocket's playbook: spot a business that works in one country, launch it fast where it doesn't exist.
+- Demo: a dark globe. Keenable searches in many languages for missing products: tools thriving in one market with no local equivalent in another, plus real local demand (e.g. 340 German forum posts asking for it, with links); each gap glows. A judge taps a gap; a beam crosses the globe; agents build the local version live (local landing page, positioning, price from local competitors, cited); CREEM launches it in EUR with VAT handled as merchant of record; the posts that asked for it appear as "your first customers"; a judge buys and the hole lights up.
+- Who pays: founders and venture studios (EUR 499 per validated gap + launched MVP, or revenue share); CREEM gets a merchant in a new market. Business models are copied, never code or brands; the original is credited on screen.
+- Pitch opener: "Ten years ago, Rocket Internet needed 400 people to copy a business into a new country. We need 90 seconds."
+- Scores: 15 / 19 / 18 / 18 / 19 = official 89; ours 72/80; final 89.
+
+### FIVE FOUNDERS (bookmarked 10:29, "somewhat interesting"): final 86
+**Five AI startups race to build what you need. You only pay the winner.**
+- The judge states a need; five agent "startups" with different strategies build competing versions live in parallel lanes (harness fleet + Ultra), each using Keenable for competitors, design references and pricing. At 90 s the judge picks one, pays it through CREEM, gets a licence key; the losers stay for sale.
+- Who pays: buyers get five finished options before paying anyone.
+- Weakness: can look like "Lovable with tabs". Scores: 14 / 17 / 16 / 18 / 20 = official 85; final 86.
+
+**Combination to explore (user, 10:29): ROCKET x FIVE FOUNDERS.**
+
 ## Rejected at 09:49
 
 ### TRUE FANS: final 87 ("incredibly boring, no ambition, awful use of CREEM")
@@ -138,3 +154,6 @@ SWITCHBOARD (switch SaaS to indie equivalents, 88: "generic"), REFUND RAIDERS (A
 
 ## Rejected at 10:25
 HAGGLE ME (argue for a better price, lie and it goes up, 88: "boring, overused"), SEVEN STEPS (Collison's seven-step agent business, 88: "boring"), HONEST QVC (AI-hosted live shopping with fact-check banners, 87).
+
+## Rejected at 10:29
+HUSTLE (agent finds clients for your skills), AI KICKSTARTER (fund it, AI builds it same day; FablePool exists), RESURRECTION LIVE: all "boring".
