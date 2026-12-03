@@ -174,3 +174,8 @@ HUSTLE (agent finds clients for your skills), AI KICKSTARTER (fund it, AI builds
 
 ## Deep pipeline 10:32-10:42 (40 ideas, blind-judged)
 All 40 ideas, blind scores, top-8 rewrites: see pipeline/ folder (gen-A..E.md, scores.md, rewrites.md, rescores.md if present). Blind top before rewrite: MELT 78, SAMWER MACHINE 73, RAISE 73, BRICKED 72, UNWRAP 72, OWN IT 72, FOUNDER WRAPPED 71, OG 71.
+
+## MASTER IDEAS (10:57)
+- **MASTER 3: X-RAY** (SECRET MENU + PAID WHAT? + FREE WITH YOUR...): an X-ray of your money: every leak, hidden price and perk you already own; user: "very interesting, something I would pay for". Being upgraded toward 95.
+- **MASTER 2: STORMCHASER** (BLACKOUT + OPPORTUNIST + RADAR): when the market breaks, we're there in 90 seconds; user: "keep in mind". Being upgraded toward 95.
+- MASTER 1: GENESIS ENGINE (COSMOS + ROCKET + SPAWN + FIVE FOUNDERS): rejected, "no consumer or business would pay".
